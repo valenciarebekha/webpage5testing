@@ -1,0 +1,112 @@
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "main main "
+        "footer footer";
+
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 20px;
+    box-sizing: border-box;
+
+
+}
+
+nav {
+    grid-area: nav;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 20px;
+    list-style: none;
+    padding: 0px;
+    gap: 20px;
+
+}
+
+header {
+    grid-area: header;
+}
+
+
+main {
+    grid-area: main;
+    display: flex;
+    margin-right: 0;
+    margin-left: 0px;
+    flex-direction: column;
+
+}
+
+p {
+    font-family: sans-serif;
+    font-size: 20px;
+    margin: 5px;
+    padding: 10px;
+    overflow-wrap: break-word;
+}
+
+footer {
+    grid-area: footer;
+    text-align: center;
+    background-color: whitesmoke;
+    margin: 30px;
+    border: solid black;
+    border-radius: 5px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    border-style: solid;
+    padding: 10px;
+    font-family: sans-serif;
+    border-radius: 10px;
+    box-shadow: 0 0 5px lightslategray;
+    background-color: whitesmoke;
+
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+}
+
+
+/* how to make links more user friendly and interactive*/
+nav a {
+    text-decoration: underline;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+    transition: 0.2s;
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid black;
+    background-color: whitesmoke;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #555;
+    text-decoration: none;
+}
+
+.project-link:visited {
+    color: purple;
+}
+
+html {
+    background-color: white;
+}

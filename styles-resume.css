@@ -1,0 +1,113 @@
+  ul {
+      list-style-position: inside;
+      padding: 0px 30px;
+
+  }
+
+  ul li {
+      text-align: left;
+  }
+
+  section {
+      border: 1px solid black;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 0 5px lightslategray;
+      background-color: whitesmoke;
+  }
+
+  main {
+      gap: 20px;
+  }
+
+
+  .resume-sections {
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      align-items: stretch;
+
+  }
+
+  .edu-work-container {
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      align-items: stretch;
+      margin: 40px 0;
+
+  }
+
+  .resume-sections .box,
+  .edu-work-cointainer .box {
+      flex: 1;
+  }
+
+
+
+  @media screen and (max-width: 600px) {
+      .container {
+          display: grid;
+          grid-template-areas:
+              "header"
+              "nav"
+              "main"
+              "footer";
+
+          grid-template-columns: 1fr;
+          padding: 10px;
+
+      }
+
+      header {
+          text-align: center;
+      }
+
+      aside {
+          text-align: center;
+      }
+
+      main {
+          margin: 0;
+          gap: 20px;
+          padding: 10px;
+          flex-direction: column;
+      }
+
+
+      footer {
+          padding-left: 0;
+          padding: 10px;
+          text-align: center;
+      }
+
+      nav {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 10px;
+          margin: 0;
+      }
+
+      nav a {
+          width: 100px;
+          max-width: 250px;
+          text-align: center
+      }
+
+
+      section {
+          border: 1px solid black;
+          text-align: center;
+          padding: 10px;
+      }
+
+      .resume-sections {
+          flex-direction: column;
+      }
+
+      .edu-work-container {
+          flex-direction: column;
+      }
+  }
